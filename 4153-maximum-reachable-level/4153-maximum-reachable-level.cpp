@@ -5,9 +5,9 @@ public:
         while(x<70&& t>=fastRate){
             if(x<100){
                 x=x+1;
-               
+                t=t-fastRate;
             }
-             t=t-fastRate;
+           
         }
         while(x>=70&&t>=slowRate){
             if(x<100){
